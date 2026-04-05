@@ -1,0 +1,101 @@
+<html>
+        <head><title>Downloaded HTML</title></head>
+        <body>
+            <pre style="white-space: pre-wrap; word-wrap: break-word;"><!DOCTYPE html>
+
+
+    #inputArea {
+      margin-top: 10px;
+    }
+
+
+    input {
+      padding: 8px;
+      border: 2px solid hotpink;
+      border-radius: 10px;
+      width: 60%;
+    }
+
+
+    button {
+      padding: 8px 15px;
+      background: hotpink;
+      border: none;
+      color: white;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+
+    button:hover {
+      background: deeppink;
+    }
+
+
+    .msg {
+      margin: 5px 0;
+    }
+
+
+    .username {
+      color: blue;
+      font-weight: bold;
+    }
+
+
+    marquee {
+      color: purple;
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+
+
+  <h1>✨ Y2K Chat Room ✨</h1>
+  <marquee>Welcome!!! Add me on AIM 💿💖 ~ *~* Stay groovy *~*</marquee>
+
+
+  <div id="chatbox"></div>
+
+
+  <div id="inputArea">
+    <input id="username" placeholder="screen name...">
+    <br><br>
+    <input id="message" placeholder="type ur message...">
+    <button onclick="sendMessage()">Send</button>
+  </div>
+
+
+  <script>
+    function sendMessage() {
+      const user = document.getElementById("username").value;
+      const msg = document.getElementById("message").value;
+
+
+      if (user === "" || msg === "") return;
+
+
+      const chatbox = document.getElementById("chatbox");
+
+
+      const messageElement = document.createElement("div");
+      messageElement.classList.add("msg");
+      messageElement.innerHTML = `<span class="username">${user}:</span> ${msg}`;
+
+
+      chatbox.appendChild(messageElement);
+      chatbox.scrollTop = chatbox.scrollHeight;
+
+
+      document.getElementById("message").value = "";
+    }
+  </script>
+
+
+</body>
+</html>
+</pre>
+        </body>
+    </html>
